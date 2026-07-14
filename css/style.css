@@ -1,0 +1,611 @@
+/* =========================
+   Google Fonts
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Lobster+Two:wght@400;700&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+/* =========================
+   Global Reset
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+.hide{
+    display: none;
+}
+body{
+    min-height:100vh;
+    width:100%;
+    background:#2e2e2e;
+    color:#fff;
+    overflow-x:hidden;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:1400px;
+    margin:auto;
+}
+
+/* =========================
+   Header
+========================= */
+
+header{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo i{
+    font-size:2rem;
+    color:#2bb002;
+}
+
+.logo h3{
+    font-size:2rem;
+    font-weight:700;
+}
+
+.date{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:1rem;
+    color:#d6d6d6;
+}
+
+.line{
+    width:100%;
+    height:1px;
+    background:#616161;
+    margin:20px 0;
+    border-radius:50px;
+}
+
+/* =========================
+   Main
+========================= */
+
+main{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* =========================
+   Summary Section
+========================= */
+
+.summary-section{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    width:100%;
+}
+
+.summary{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+
+    padding:20px;
+
+    background:#3a3a3a;
+    border:1px solid #616161;
+    border-radius:12px;
+
+    transition:.3s;
+}
+
+.summary:hover{
+    border-color:#8b8b8b;
+    transform:translateY(-3px);
+}
+
+.left{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+
+.summary-title{
+    font-size:.95rem;
+    color:#d8d8d8;
+}
+
+.summary-amount{
+    font-size:clamp(2rem,3vw,2.6rem);
+    font-weight:700;
+}
+
+.summary-msg{
+    font-size:.8rem;
+    color:#bdbdbd;
+}
+
+.income-summary .summary-amount{
+    color:#00ff55;
+}
+
+.expense-summary .summary-amount{
+    color:#ff3b3b;
+}
+
+.right{
+    width:70px;
+    height:70px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:50%;
+    flex-shrink:0;
+}
+
+.right i{
+    font-size:2rem;
+}
+
+.balance-logo{
+    color:#15abdd;
+    background:#15abdd25;
+}
+
+.income-logo{
+    color:#00ff55;
+    background:#00ff5525;
+}
+
+.expense-logo{
+    color:#ff3b3b;
+    background:#ff3b3b25;
+}
+/* =========================
+   Transaction Form
+========================= */
+
+.transaction-form{
+    width:100%;
+    background:#3a3a3a;
+    border:1px solid #616161;
+    border-radius:12px;
+    padding:20px;
+    color:#fff;
+}
+
+.transaction-form h2{
+    margin-bottom:20px;
+    font-size:1.5rem;
+    font-weight:700;
+}
+
+/* =========================
+   Form Layout
+========================= */
+
+form{
+    display:grid;
+    grid-template-columns:repeat(6,1fr);
+    gap:20px;
+    align-items:end;
+}
+
+.input-group{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+
+.input-group label{
+    font-size:.9rem;
+    color:#d8d8d8;
+    font-weight:500;
+}
+
+/* =========================
+   Inputs
+========================= */
+
+.input-group input{
+    width:100%;
+    height:45px;
+    padding:0 12px;
+
+    background:#2e2e2e;
+    color:#fff;
+
+    border:1px solid #616161;
+    border-radius:8px;
+
+    outline:none;
+
+    transition:.25s;
+}
+
+.input-group input::placeholder{
+    color:#9d9d9d;
+}
+
+.input-group input:focus{
+    border-color:#2bb002;
+    box-shadow:0 0 0 3px rgba(43,176,2,.15);
+}
+
+/* Hide number arrows */
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button{
+    -webkit-appearance:none;
+    margin:0;
+}
+
+input[type="number"]{
+    appearance:textfield;
+}
+
+/* =========================
+   Radio Buttons
+========================= */
+
+.radio-group{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin-top:5px;
+}
+
+.radio-group label{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:500;
+}
+
+.radio-group input[type="radio"]{
+    width:18px;
+    height:18px;
+    margin:0;
+    cursor:pointer;
+}
+
+.income-label input[type="radio"]{
+    accent-color:#00ff55;
+}
+
+.expense-label input[type="radio"]{
+    accent-color:#ff3b3b;
+}
+/* =========================
+   Button
+========================= */
+
+.btn{
+    display:flex;
+    align-items:end;
+}
+
+#submit-btn{
+    width:100%;
+    height:45px;
+
+    border:none;
+    border-radius:8px;
+
+    background:#02a502;
+    color:#fff;
+
+    font-size:15px;
+    font-weight:600;
+
+    cursor:pointer;
+    transition:.3s;
+}
+
+#submit-btn:hover{
+    background:#028702;
+}
+
+#submit-btn:active{
+    transform:scale(.98);
+}
+/* =========================
+   Transaction History
+========================= */
+
+.transactions-history{
+    width:100%;
+    background:#3a3a3a;
+    border:1px solid #616161;
+    border-radius:12px;
+    padding:20px;
+    color:#fff;
+}
+
+.transactions-history h2{
+    margin-bottom:20px;
+    font-size:1.5rem;
+    font-weight:700;
+}
+
+.transaction-card-stack{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+/* Empty State */
+
+.empty-message{
+    text-align:center;
+    color:#9d9d9d;
+    padding:40px 20px;
+    font-size:1rem;
+}
+
+/* =========================
+   Transaction Card
+========================= */
+
+.transaction-card{
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr 1fr auto;
+
+    align-items:center;
+    gap:20px;
+
+    padding:16px 18px;
+
+    background:#2e2e2e;
+    border:1px solid #616161;
+    border-radius:10px;
+
+    transition:.3s;
+}
+
+.transaction-card:hover{
+    border-color:#8d8d8d;
+    transform:translateY(-2px);
+}
+
+.transaction-info{
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+}
+
+.transaction-title{
+    font-size:1.1rem;
+    font-weight:600;
+}
+
+.transaction-note{
+    font-size:.82rem;
+    color:#bdbdbd;
+}
+
+.transaction-type{
+    width:fit-content;
+    padding:8px 14px;
+    border-radius:50px;
+    font-size:.85rem;
+    font-weight:600;
+}
+
+.Income{
+    color:#00ff55;
+    background:#00ff5520;
+    border:1px solid #00ff55;
+}
+
+.Expense{
+    color:#ff3b3b;
+    background:#ff3b3b20;
+    border:1px solid #ff3b3b;
+}
+
+.transaction-amount{
+    font-size:1rem;
+    font-weight:700;
+}
+
+.transaction-date{
+    color:#cfcfcf;
+    font-size:.9rem;
+}
+
+/* =========================
+   Action Buttons
+========================= */
+
+.action-btns{
+    display:flex;
+    gap:10px;
+}
+
+.action-btns button{
+    width:40px;
+    height:40px;
+
+    border-radius:8px;
+    background:transparent;
+
+    cursor:pointer;
+    transition:.25s;
+}
+
+.edit-btn{
+    color:#1f7cff;
+    border:1px solid #1f7cff;
+}
+
+.edit-btn:hover{
+    background:#1f7cff;
+    color:#fff;
+}
+
+.delete-btn{
+    color:#ff3b3b;
+    border:1px solid #ff3b3b;
+}
+
+.delete-btn:hover{
+    background:#ff3b3b;
+    color:#fff;
+}
+
+/* =========================
+   Footer
+========================= */
+
+footer{
+    margin-top:25px;
+    text-align:center;
+    color:#d8d8d8;
+    font-size:.95rem;
+}
+
+footer span{
+    font-family:"Lobster Two",sans-serif;
+    color:#fff;
+    font-size:1.15rem;
+}
+
+/* =========================
+   Tablet
+========================= */
+
+@media(max-width:1100px){
+
+    .summary-section{
+        grid-template-columns:1fr;
+    }
+
+    form{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .btn{
+        grid-column:1/-1;
+    }
+
+    .transaction-card{
+        grid-template-columns:1fr 1fr;
+        gap:15px;
+    }
+
+    .action-btns{
+        grid-column:1/-1;
+        justify-content:flex-end;
+    }
+
+}
+
+/* =========================
+   Mobile
+========================= */
+
+@media(max-width:768px){
+
+    body{
+        padding:15px;
+    }
+
+    header{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .logo h3{
+        font-size:1.6rem;
+    }
+
+    .date{
+        font-size:.9rem;
+    }
+
+    form{
+        grid-template-columns:1fr;
+    }
+
+    .btn{
+        grid-column:auto;
+    }
+
+    .transaction-card{
+        display:flex;
+        flex-direction:column;
+        align-items:flex-start;
+        gap:12px;
+    }
+
+    .transaction-type{
+        width:100%;
+        text-align:center;
+    }
+
+    .transaction-amount{
+        font-size:1.15rem;
+    }
+
+    .action-btns{
+        width:100%;
+        justify-content:flex-end;
+    }
+
+}
+
+/* =========================
+   Small Mobile
+========================= */
+
+@media(max-width:480px){
+
+    body{
+        padding:12px;
+    }
+
+    .summary{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .right{
+        width:60px;
+        height:60px;
+    }
+
+    .right i{
+        font-size:1.5rem;
+    }
+
+    .summary-amount{
+        font-size:2rem;
+    }
+
+    .transaction-form,
+    .transactions-history{
+        padding:15px;
+    }
+
+}

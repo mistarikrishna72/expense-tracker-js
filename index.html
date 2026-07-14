@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Expense Tracker</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lobster+Two:wght@400;700&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- ================= HEADER ================= -->
+
+        <header>
+
+            <div class="logo">
+                <i class="fa-solid fa-chart-pie"></i>
+                <h3>Expense Tracker</h3>
+            </div>
+
+            <div class="date">
+                <i class="fa-solid fa-calendar"></i>
+                <h5 id="current-date">25 July 2026, Friday</h5>
+            </div>
+
+        </header>
+
+        <div class="line"></div>
+
+        <main>
+
+            <!-- ================= SUMMARY ================= -->
+
+            <section class="summary-section">
+
+                <!-- Balance -->
+
+                <div class="balance-summary summary">
+
+                    <div class="left">
+
+                        <div class="summary-title">
+                            Total Balance
+                        </div>
+
+                        <div class="summary-amount" id="balance">
+                            ₹0
+                        </div>
+
+                        <div class="summary-msg">
+                            Your Current Balance
+                        </div>
+
+                    </div>
+
+                    <div class="right balance-logo">
+                        <i class="fa-solid fa-wallet"></i>
+                    </div>
+
+                </div>
+
+                <!-- Income -->
+
+                <div class="income-summary summary">
+
+                    <div class="left">
+
+                        <div class="summary-title">
+                            Total Income
+                        </div>
+
+                        <div class="summary-amount" id="income">
+                            ₹0
+                        </div>
+
+                        <div class="summary-msg">
+                            All Time Income
+                        </div>
+
+                    </div>
+
+                    <div class="right income-logo">
+                        <i class="fa-solid fa-arrow-trend-up"></i>
+                    </div>
+
+                </div>
+
+                <!-- Expense -->
+
+                <div class="expense-summary summary">
+
+                    <div class="left">
+
+                        <div class="summary-title">
+                            Total Expense
+                        </div>
+
+                        <div class="summary-amount" id="expense">
+                            ₹0
+                        </div>
+
+                        <div class="summary-msg">
+                            All Time Expense
+                        </div>
+
+                    </div>
+
+                    <div class="right expense-logo">
+                        <i class="fa-solid fa-arrow-trend-down"></i>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- ================= Transaction Form ================= -->
+
+            <section class="transaction-form">
+
+                <h2>Add New Transaction</h2>
+
+                <form id="transaction-form" autocomplete="off">
+
+                    <!-- Title -->
+
+                    <div class="input-group">
+
+                        <label for="title">Title</label>
+
+                        <input type="text" id="title" placeholder="Enter Title" required>
+
+                    </div>
+
+                    <!-- Amount -->
+
+                    <div class="input-group">
+
+                        <label for="amount">Amount</label>
+
+                        <input type="number" id="amount" placeholder="Enter Amount" min="1" step="0.01" required>
+
+                    </div>
+
+                    <!-- Note -->
+
+                    <div class="input-group">
+
+                        <label for="note">Note</label>
+
+                        <input type="text" id="note" placeholder="Enter Note" required>
+
+                    </div>
+
+                    <!-- Transaction Type -->
+
+                    <div class="input-group">
+
+                        <label>Type</label>
+
+                        <div class="radio-group">
+
+                            <label class="income-label">
+
+                                <input type="radio" name="category" value="Income" required>
+
+                                Income
+
+                            </label>
+
+                            <label class="expense-label">
+
+                                <input type="radio" name="category" value="Expense">
+
+                                Expense
+
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Date -->
+
+                    <div class="input-group">
+
+                        <label for="date">Date</label>
+
+                        <input type="date" id="date" required>
+
+                    </div>
+
+                    <!-- Submit Button -->
+
+                    <div class="btn">
+
+                        <button type="submit" id="submit-btn">
+
+                            Add Transaction
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </section>
+            <!-- ================= Transactions History ================= -->
+
+            <section class="transactions-history">
+
+                <h2>Transactions</h2>
+
+                <div class="transaction-card-stack" id="transaction-list">
+
+                    <!-- Empty State -->
+
+                    <p class="empty-message hide">
+                        No Transactions Yet
+                    </p>
+
+            </section>
+
+        </main>
+
+        <!-- ================= Footer ================= -->
+
+        <footer>
+
+            Made by
+            <span>Mistari Krishna</span>
+
+        </footer>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
